@@ -1,0 +1,16 @@
+{
+  "name": "anime-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Anime scraping API — AnimeHeaven + anime-indo",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cheerio": "^1.0.0"
+  }
+}
